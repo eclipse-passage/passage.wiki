@@ -5,10 +5,10 @@ The Eclipse Passage project aims to provide rich and easily adaptable capabiliti
 
 The Eclipse Passage represents several sets of components for license management:
 
-### Licensing Runtime Interfaces
-### Licensing Operator Client
-### Licensing Back-end Server
-### Licensing Definition IDE Tools
+#### Licensing Runtime Interfaces
+#### Licensing Operator Client
+#### Licensing Back-end Server
+#### Licensing Definition IDE Tools
 
 Eclipse Passage is primary focused to support OSGi-based products:
 ### Capability-based licensing constraints definitions
@@ -23,7 +23,7 @@ Preliminary overview of floating licensing business procedure:
 * Client has licensing key ;
 * Client has a floating license grant;
 
-Floating workflow:
+##Floating workflow:
 1. The client collects all licensing parameters (features).
 2. Decrypt license grant to explore the licensing plan.
 3. Prepare a license request in JSON format.
