@@ -1,0 +1,21 @@
+# _Define_
+
+To license a product we should tell Passage, what the _product_ is. To license a part of a product, we, again, should notify Passage on how it can recognize one.
+
+Passage expects the following _metainformation_.
+
+## _Project_ definition
+
+Project is a simple notion: it has a unique _name_ identifier and a _version_, which evolves according to your release plan.
+
+Each version of the product is to be defined separately for Passage as they are all different licensing targets.
+
+## _Feature_ definition
+Feature is like a product in a product. Is also is defined with an _identifier_ and a _version_.
+A feature versions are evolving its own way, which can or cannot correlate with the embracing product evolution.
+
+## Work to do
+Thus, for _define_ phase, you should
+
+ - invent a _product identifier_ and a _version_, which are the key values for the whole licensing configuration;
+ - optionally grasp sets of separable functionality (_features_), _identify_ each of them, and assign a _version_ to the current state of them.
