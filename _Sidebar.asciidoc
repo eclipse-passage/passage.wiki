@@ -1,3 +1,5 @@
 = User Guide
 
 https://github.com/eclipse-passage/passage/wiki/Define2[Define]
+
+include::userguide/Define.asciidoc[]
