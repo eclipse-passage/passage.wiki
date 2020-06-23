@@ -1,4 +1,4 @@
 = User Guide
 
-link:https://github.com/eclipse-passage/passage/wiki/Define[Define]
-link:https://github.com/eclipse-passage/passage/wiki/Define-with-operator[Define with Operator]
+ - link:https://github.com/eclipse-passage/passage/wiki/Define[Define]
+ - link:https://github.com/eclipse-passage/passage/wiki/Define-with-operator[Define with Operator]
