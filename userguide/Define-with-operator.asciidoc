@@ -1,0 +1,19 @@
+= _Define_ with Operator
+
+Defining identifiers and versions for _product_ and _features_ is all you need for the following _compile_ phase,
+but is not enough for _operating_ with licenses. In order to issue a proper license,
+we must formalize this information for further use.
+
+== Operator RCP
+We supply link:https://download.eclipse.org/passage/downloads/release/0.9.0/operator/[Operator client]
+to cover all not-development aspects of licensing:
+
+ - metainformation definition, storage and analysis
+ - issuing licenses
+
+== Features
+Passage treat _feature_ as a construction block for a _product_ and keeps 'em in __feature set__s.
+
+Define feature set with Passage Operator:
+image::images/operator/features-and-versions.png[]
+
